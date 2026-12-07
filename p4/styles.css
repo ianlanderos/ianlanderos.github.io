@@ -1,0 +1,244 @@
+/* General website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f1;
+    color: #222222;
+    line-height: 1.5;
+}
+
+/* Header */
+
+header {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: -3px;
+    margin: 0;
+    color: #173d2d;
+}
+
+header p {
+    margin: 0;
+    color: #666666;
+}
+
+/* Main layout */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Overall grade display */
+
+.grade-summary {
+    background-color: #173d2d;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.grade-summary p {
+    margin: 8px 0;
+    color: #d3e2d8;
+}
+
+#overall-grade {
+    font-size: 72px;
+    line-height: 1.2;
+    letter-spacing: -4px;
+    margin: 10px 0;
+}
+
+#letter-grade {
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Content cards */
+
+.card {
+    background-color: white;
+    border: 1px solid #e0e3dc;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+.card h2 {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+    margin: 0 0 8px;
+}
+
+.description {
+    color: #777777;
+    font-size: 14px;
+    margin: 0 0 20px;
+}
+
+/* Form styling */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d5d8d2;
+    border-radius: 6px;
+    background-color: #fafbf9;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #668b76;
+    border-color: #668b76;
+}
+
+.input-row {
+    display: flex;
+    gap: 16px;
+}
+
+.input-row > div {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    background-color: #173d2d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 13px 18px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #2b5943;
+}
+
+.secondary-button {
+    background-color: #eeeeea;
+    color: #333333;
+    margin-top: 20px;
+}
+
+.secondary-button:hover {
+    background-color: #deded8;
+}
+
+.remove-button {
+    width: auto;
+    background-color: #f7e9e9;
+    color: #a33232;
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+.remove-button:hover {
+    background-color: #efd0d0;
+}
+
+/* Assignment table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    color: #777777;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+th,
+td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Messages and final exam result */
+
+.message {
+    color: #a33232;
+    font-size: 14px;
+    margin: 10px 0 0;
+}
+
+.result-box {
+    background-color: #edf3ee;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    color: #173d2d;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #888888;
+    font-size: 12px;
+    padding: 10px 20px 30px;
+}
+
+/* Mobile screen adjustments */
+
+@media (max-width: 600px) {
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    #overall-grade {
+        font-size: 56px;
+    }
+
+    th,
+    td {
+        padding: 10px 6px;
+    }
+}
